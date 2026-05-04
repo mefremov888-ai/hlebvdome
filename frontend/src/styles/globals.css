@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: 'Raleway', 'Helvetica Neue', sans-serif;
+    color: #2B2924;
+    background: #FDFCFA;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', Georgia, serif;
+  }
+}
+
+@layer utilities {
+  .text-gold { color: #C8943E; }
+  .bg-gold { background-color: #C8943E; }
+  .bg-gold-hover:hover { background-color: #D4A854; }
+  .border-gold { border-color: #C8943E; }
+  .text-brand-orange { color: #F39517; }
+  .bg-brand-orange { background-color: #F39517; }
+  .text-brand-green { color: #517F00; }
+}

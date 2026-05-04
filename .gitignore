@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.env
+.env.local
+.venv/
+node_modules/
+.next/
+uploads/
+*.db
+.pytest_cache/
+tsconfig.tsbuildinfo
+.next-old-*/
+.DS_Store
